@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727135574990",
+    "project_id": "uas-react-39a53",
+    "storage_bucket": "uas-react-39a53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727135574990:android:YOUR_ANDROID_APP_ID",
+        "android_client_info": {
+          "package_name": "com.siakad.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACCXCIyHPrDxqVaFkQbyMUEAd5h8dS1H0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
